@@ -121,7 +121,7 @@ src/
 
 | PR                      | 병합 방식             |
 | ----------------------- | --------------------- |
-| 작업 브랜치 → `develop` | Squash and merge      |
+| 작업 브랜치 → `develop` | Create a merge commit |
 | `develop` → `main`      | Create a merge commit |
 
 두 PR 모두 팀원 한 명 이상이 승인하고 GitHub Actions의 `lint`와 `build`가 모두 통과하면 병합합니다. `main`과 `develop`은 PR을 통해 변경합니다.
