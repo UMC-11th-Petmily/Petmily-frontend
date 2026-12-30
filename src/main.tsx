@@ -23,6 +23,14 @@ async function startApp() {
       </QueryClientProvider>
     </StrictMode>,
   );
+
+  if (import.meta.env.PROD && "serviceWorker" in navigator) {
+    void navigator.serviceWorker
+      .register("/sw.js", { scope: "/" })
+      .catch((error: unknown) => {
+        console.error("Service Worker 등록 실패", error);
+      });
+  }
 }
 
 void startApp();
